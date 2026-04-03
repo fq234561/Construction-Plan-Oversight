@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# OpenClaw local runtime data
+.openclaw/
+
+# Temp / inspection artifacts
+_xlsx_inspect/
+_people_xlsx_inspect/
+temp-vercel-skills/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+
+# Archives
+*.zip

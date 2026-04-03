@@ -1,0 +1,9 @@
+﻿{
+  "name": "resend-local-test",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "resend": "^6.9.2"
+  }
+}

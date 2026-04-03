@@ -1,0 +1,883 @@
+{
+  "sourceFile": "人员映射关系.xlsx",
+  "teams": [
+    {
+      "sourceSheet": "Sheet2",
+      "area": "江北",
+      "company": "广脉科技股份有限公司",
+      "teamLeader": "江北-广脉-谢陆军",
+      "projectManager": "沈华松",
+      "projectManagerEmail": "13958356955@163.com",
+      "admin": "丁锴",
+      "adminEmail": "",
+      "supervisorName": "陈锋",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "江北",
+      "company": "广脉科技股份有限公司",
+      "teamLeader": "江北-广脉-尹有财",
+      "projectManager": "沈华松",
+      "projectManagerEmail": "13958356955@163.com",
+      "admin": "丁锴",
+      "adminEmail": "",
+      "supervisorName": "陈锋",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "江北",
+      "company": "广脉科技股份有限公司",
+      "teamLeader": "江北-广脉-李德超",
+      "projectManager": "沈华松",
+      "projectManagerEmail": "13958356955@163.com",
+      "admin": "丁锴",
+      "adminEmail": "",
+      "supervisorName": "陈锋",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "宁海",
+      "company": "浙江八方电信有限公司",
+      "teamLeader": "宁海-八方-唐少剑",
+      "projectManager": "周亮",
+      "projectManagerEmail": "zhouliang2172@126.com",
+      "admin": "何方毅",
+      "adminEmail": "",
+      "supervisorName": "童先操",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "宁海",
+      "company": "浙江八方电信有限公司",
+      "teamLeader": "宁海-八方-楼琨珂",
+      "projectManager": "周亮",
+      "projectManagerEmail": "zhouliang2172@126.com",
+      "admin": "何方毅",
+      "adminEmail": "",
+      "supervisorName": "童先操",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "宁海",
+      "company": "浙江八方电信有限公司",
+      "teamLeader": "宁海-八方-李斌",
+      "projectManager": "周亮",
+      "projectManagerEmail": "zhouliang2172@126.com",
+      "admin": "何方毅",
+      "adminEmail": "",
+      "supervisorName": "童先操",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "宁海",
+      "company": "浙江八方电信有限公司",
+      "teamLeader": "宁海-八方-孙海利",
+      "projectManager": "周亮",
+      "projectManagerEmail": "zhouliang2172@126.com",
+      "admin": "何方毅",
+      "adminEmail": "",
+      "supervisorName": "童先操",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "象山",
+      "company": "浙江八方电信有限公司",
+      "teamLeader": "象山-八方-杨则波",
+      "projectManager": "陈春华",
+      "projectManagerEmail": "18858241522@139.com",
+      "admin": "吴恩慈",
+      "adminEmail": "",
+      "supervisorName": "商王磊",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "余姚",
+      "company": "南京铁马信息技术有限公司",
+      "teamLeader": "余姚-铁马-梁启坤",
+      "projectManager": "张燊",
+      "projectManagerEmail": "18768522922@139.com",
+      "admin": "黄立新",
+      "adminEmail": "",
+      "supervisorName": "韩路阳",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "余姚",
+      "company": "南京铁马信息技术有限公司",
+      "teamLeader": "余姚-铁马-贺金锐",
+      "projectManager": "张燊",
+      "projectManagerEmail": "18768522922@139.com",
+      "admin": "黄立新",
+      "adminEmail": "",
+      "supervisorName": "韩路阳",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "余姚",
+      "company": "南京铁马信息技术有限公司",
+      "teamLeader": "余姚-铁马-廖建军",
+      "projectManager": "张燊",
+      "projectManagerEmail": "18768522922@139.com",
+      "admin": "黄立新",
+      "adminEmail": "",
+      "supervisorName": "韩路阳",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "奉化",
+      "company": "广脉科技股份有限公司",
+      "teamLeader": "奉化-广脉-艾广宽",
+      "projectManager": "陈彬彬",
+      "projectManagerEmail": "13732489004@139.com",
+      "admin": "王洪波",
+      "adminEmail": "",
+      "supervisorName": "蒋顺宝",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "奉化",
+      "company": "广脉科技股份有限公司",
+      "teamLeader": "奉化-广脉-成思",
+      "projectManager": "陈彬彬",
+      "projectManagerEmail": "13732489004@139.com",
+      "admin": "王洪波",
+      "adminEmail": "",
+      "supervisorName": "蒋顺宝",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "北仑",
+      "company": "杭州纵横通信股份有限公司",
+      "teamLeader": "北仑-纵横-王师友",
+      "projectManager": "孙秀君",
+      "projectManagerEmail": "zkq57460999@163.com",
+      "admin": "沃争力",
+      "adminEmail": "",
+      "supervisorName": "黄一冠",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "慈溪",
+      "company": "浙江浙天通信工程有限公司",
+      "teamLeader": "慈溪-浙天-孙明珠",
+      "projectManager": "刘玉军",
+      "projectManagerEmail": "15058073724@139.com",
+      "admin": "史琦",
+      "adminEmail": "",
+      "supervisorName": "胡岳杰",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "慈溪",
+      "company": "浙江浙天通信工程有限公司",
+      "teamLeader": "慈溪-浙天-王宇",
+      "projectManager": "刘玉军",
+      "projectManagerEmail": "15058073724@139.com",
+      "admin": "史琦",
+      "adminEmail": "",
+      "supervisorName": "胡岳杰",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "慈溪",
+      "company": "浙江浙天通信工程有限公司",
+      "teamLeader": "慈溪-浙天-蒋明伟",
+      "projectManager": "刘玉军",
+      "projectManagerEmail": "15058073724@139.com",
+      "admin": "史琦",
+      "adminEmail": "",
+      "supervisorName": "胡岳杰",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "镇海",
+      "company": "浙江浙天通信工程有限公司",
+      "teamLeader": "镇海-浙天-郑忠华",
+      "projectManager": "段言",
+      "projectManagerEmail": "137815369@qq.com",
+      "admin": "苗青杰",
+      "adminEmail": "",
+      "supervisorName": "阙鑫泰",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "海曙",
+      "company": "广脉科技股份有限公司",
+      "teamLeader": "海曙-广脉-韩贺山",
+      "projectManager": "方祺",
+      "projectManagerEmail": "1318000531@qq.com",
+      "admin": "李亚洲",
+      "adminEmail": "",
+      "supervisorName": "谢远乐",
+      "supervisorEmail": "2086810644@qq.com"
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "海曙",
+      "company": "广脉科技股份有限公司",
+      "teamLeader": "海曙-广脉-刘理想",
+      "projectManager": "方祺",
+      "projectManagerEmail": "1318000531@qq.com",
+      "admin": "李亚洲",
+      "adminEmail": "",
+      "supervisorName": "谢远乐",
+      "supervisorEmail": "2086810644@qq.com"
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "鄞州",
+      "company": "杭州纵横通信股份有限公司",
+      "teamLeader": "鄞州-纵横-屈俊灿",
+      "projectManager": "王曼",
+      "projectManagerEmail": "245437601@qq.com",
+      "admin": "朱昊鹤",
+      "adminEmail": "",
+      "supervisorName": "朱宝行",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "鄞州",
+      "company": "杭州纵横通信股份有限公司",
+      "teamLeader": "鄞州-纵横-杨勇波",
+      "projectManager": "王曼",
+      "projectManagerEmail": "245437601@qq.com",
+      "admin": "朱昊鹤",
+      "adminEmail": "",
+      "supervisorName": "朱宝行",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "象山",
+      "company": "杭州纵横通信股份有限公司",
+      "teamLeader": "象山-纵横-汪天诺",
+      "projectManager": "马要发",
+      "projectManagerEmail": "13957437671@139.com",
+      "admin": "史晓晓",
+      "adminEmail": "",
+      "supervisorName": "商王磊",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "象山",
+      "company": "杭州纵横通信股份有限公司",
+      "teamLeader": "象山-纵横-张映林",
+      "projectManager": "马要发",
+      "projectManagerEmail": "13957437671@139.com",
+      "admin": "史晓晓",
+      "adminEmail": "",
+      "supervisorName": "商王磊",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "奉化",
+      "company": "杭州纵横通信股份有限公司",
+      "teamLeader": "奉化-纵横-朱明福",
+      "projectManager": "陈彬彬",
+      "projectManagerEmail": "13732489004@139.com",
+      "admin": "陈恺",
+      "adminEmail": "",
+      "supervisorName": "蒋顺宝",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "奉化",
+      "company": "杭州纵横通信股份有限公司",
+      "teamLeader": "奉化-纵横-卢本俊",
+      "projectManager": "陈彬彬",
+      "projectManagerEmail": "13732489004@139.com",
+      "admin": "陈恺",
+      "adminEmail": "",
+      "supervisorName": "蒋顺宝",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "宁海",
+      "company": "杭州纵横通信股份有限公司",
+      "teamLeader": "宁海-纵横-黎禹宏",
+      "projectManager": "汪志华",
+      "projectManagerEmail": "13685876157@139.com",
+      "admin": "娄胜",
+      "adminEmail": "",
+      "supervisorName": "童先操",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "宁海",
+      "company": "杭州纵横通信股份有限公司",
+      "teamLeader": "宁海-纵横-黄帅",
+      "projectManager": "汪志华",
+      "projectManagerEmail": "13685876157@139.com",
+      "admin": "娄胜",
+      "adminEmail": "",
+      "supervisorName": "童先操",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "鄞州",
+      "company": "嘉环科技股份有限公司",
+      "teamLeader": "鄞州-嘉环-高昌光",
+      "projectManager": "王帆",
+      "projectManagerEmail": "13989815252@139.com",
+      "admin": "马伟康",
+      "adminEmail": "",
+      "supervisorName": "王亦褀",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "鄞州",
+      "company": "嘉环科技股份有限公司",
+      "teamLeader": "鄞州-嘉环-陈宏东",
+      "projectManager": "王帆",
+      "projectManagerEmail": "13989815252@139.com",
+      "admin": "马伟康",
+      "adminEmail": "",
+      "supervisorName": "王亦褀",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "鄞州",
+      "company": "嘉环科技股份有限公司",
+      "teamLeader": "鄞州-嘉环-张建尧",
+      "projectManager": "王帆",
+      "projectManagerEmail": "13989815252@139.com",
+      "admin": "马伟康",
+      "adminEmail": "",
+      "supervisorName": "王亦褀",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "鄞州",
+      "company": "嘉环科技股份有限公司",
+      "teamLeader": "鄞州-嘉环-杨可可",
+      "projectManager": "王帆",
+      "projectManagerEmail": "13989815252@139.com",
+      "admin": "马伟康",
+      "adminEmail": "",
+      "supervisorName": "王亦褀",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "鄞州",
+      "company": "嘉环科技股份有限公司",
+      "teamLeader": "鄞州-嘉环-蒋劲松",
+      "projectManager": "王帆",
+      "projectManagerEmail": "13989815252@139.com",
+      "admin": "马伟康",
+      "adminEmail": "",
+      "supervisorName": "王亦褀",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "海曙",
+      "company": "嘉环科技股份有限公司",
+      "teamLeader": "海曙-嘉环-代皖皖",
+      "projectManager": "史磊浩",
+      "projectManagerEmail": "1051479861@qq.com",
+      "admin": "谢云斌",
+      "adminEmail": "",
+      "supervisorName": "曹炳鑫",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "海曙",
+      "company": "嘉环科技股份有限公司",
+      "teamLeader": "海曙-嘉环-李飞跃",
+      "projectManager": "史磊浩",
+      "projectManagerEmail": "1051479861@qq.com",
+      "admin": "谢云斌",
+      "adminEmail": "",
+      "supervisorName": "曹炳鑫",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "海曙",
+      "company": "嘉环科技股份有限公司",
+      "teamLeader": "海曙-嘉环-宛敏飞",
+      "projectManager": "史磊浩",
+      "projectManagerEmail": "1051479861@qq.com",
+      "admin": "谢云斌",
+      "adminEmail": "",
+      "supervisorName": "曹炳鑫",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "海曙",
+      "company": "嘉环科技股份有限公司",
+      "teamLeader": "海曙-嘉环-蹇正权",
+      "projectManager": "史磊浩",
+      "projectManagerEmail": "1051479861@qq.com",
+      "admin": "谢云斌",
+      "adminEmail": "",
+      "supervisorName": "曹炳鑫",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "海曙",
+      "company": "嘉环科技股份有限公司",
+      "teamLeader": "海曙-嘉环-常锦林",
+      "projectManager": "史磊浩",
+      "projectManagerEmail": "1051479861@qq.com",
+      "admin": "谢云斌",
+      "adminEmail": "",
+      "supervisorName": "曹炳鑫",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "余姚",
+      "company": "润建股份有限公司",
+      "teamLeader": "余姚-润建-姚中平",
+      "projectManager": "何建刚",
+      "projectManagerEmail": "13958356858@139.com",
+      "admin": "干狄晶",
+      "adminEmail": "",
+      "supervisorName": "叶科杰",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "余姚",
+      "company": "润建股份有限公司",
+      "teamLeader": "余姚-润建-袁隆豪",
+      "projectManager": "何建刚",
+      "projectManagerEmail": "13958356858@139.com",
+      "admin": "干狄晶",
+      "adminEmail": "",
+      "supervisorName": "叶科杰",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "余姚",
+      "company": "润建股份有限公司",
+      "teamLeader": "余姚-润建-郭邦辉",
+      "projectManager": "何建刚",
+      "projectManagerEmail": "13958356858@139.com",
+      "admin": "干狄晶",
+      "adminEmail": "",
+      "supervisorName": "叶科杰",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "江北",
+      "company": "武汉虹信技术服务有限责任公司",
+      "teamLeader": "江北-虹信-王璐",
+      "projectManager": "何增峰",
+      "projectManagerEmail": "286337570@qq.com",
+      "admin": "丁锴",
+      "adminEmail": "",
+      "supervisorName": "陈锋",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "江北",
+      "company": "武汉虹信技术服务有限责任公司",
+      "teamLeader": "江北-虹信-张三新",
+      "projectManager": "何增峰",
+      "projectManagerEmail": "286337570@qq.com",
+      "admin": "丁锴",
+      "adminEmail": "",
+      "supervisorName": "陈锋",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "江北",
+      "company": "武汉虹信技术服务有限责任公司",
+      "teamLeader": "江北-虹信-季伊昌",
+      "projectManager": "何增峰",
+      "projectManagerEmail": "286337570@qq.com",
+      "admin": "丁锴",
+      "adminEmail": "",
+      "supervisorName": "陈锋",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "镇海",
+      "company": "武汉虹信技术服务有限责任公司",
+      "teamLeader": "镇海-虹信-王顺利",
+      "projectManager": "何增峰",
+      "projectManagerEmail": "286337570@qq.com",
+      "admin": "苗青杰",
+      "adminEmail": "",
+      "supervisorName": "阙鑫泰",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "镇海",
+      "company": "武汉虹信技术服务有限责任公司",
+      "teamLeader": "镇海-虹信-杨勇波",
+      "projectManager": "何增峰",
+      "projectManagerEmail": "286337570@qq.com",
+      "admin": "苗青杰",
+      "adminEmail": "",
+      "supervisorName": "阙鑫泰",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "镇海",
+      "company": "武汉虹信技术服务有限责任公司",
+      "teamLeader": "镇海-虹信-任松林",
+      "projectManager": "何增峰",
+      "projectManagerEmail": "286337570@qq.com",
+      "admin": "苗青杰",
+      "adminEmail": "",
+      "supervisorName": "阙鑫泰",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "慈溪",
+      "company": "润建股份有限公司",
+      "teamLeader": "慈溪-润建-周建军",
+      "projectManager": "吴志兵",
+      "projectManagerEmail": "14761936055@139.com",
+      "admin": "胡立茂",
+      "adminEmail": "",
+      "supervisorName": "叶科杰",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "慈溪",
+      "company": "润建股份有限公司",
+      "teamLeader": "慈溪-润建-来慧彬",
+      "projectManager": "吴志兵",
+      "projectManagerEmail": "14761936055@139.com",
+      "admin": "胡立茂",
+      "adminEmail": "",
+      "supervisorName": "叶科杰",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "慈溪",
+      "company": "润建股份有限公司",
+      "teamLeader": "慈溪-润建-杜林",
+      "projectManager": "吴志兵",
+      "projectManagerEmail": "14761936055@139.com",
+      "admin": "胡立茂",
+      "adminEmail": "",
+      "supervisorName": "叶科杰",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "慈溪",
+      "company": "润建股份有限公司",
+      "teamLeader": "慈溪-润建-李金华",
+      "projectManager": "吴志兵",
+      "projectManagerEmail": "14761936055@139.com",
+      "admin": "胡立茂",
+      "adminEmail": "",
+      "supervisorName": "叶科杰",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "慈溪",
+      "company": "润建股份有限公司",
+      "teamLeader": "慈溪-润建-余志",
+      "projectManager": "吴志兵",
+      "projectManagerEmail": "14761936055@139.com",
+      "admin": "胡立茂",
+      "adminEmail": "",
+      "supervisorName": "叶科杰",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "慈溪",
+      "company": "润建股份有限公司",
+      "teamLeader": "慈溪-润建-唐静松",
+      "projectManager": "吴志兵",
+      "projectManagerEmail": "14761936055@139.com",
+      "admin": "胡立茂",
+      "adminEmail": "",
+      "supervisorName": "叶科杰",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "北仑",
+      "company": "武汉虹信技术服务有限责任公司",
+      "teamLeader": "北仑-虹信-周标",
+      "projectManager": "何增峰",
+      "projectManagerEmail": "286337570@qq.com",
+      "admin": "周景远",
+      "adminEmail": "",
+      "supervisorName": "黄一冠",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "北仑",
+      "company": "武汉虹信技术服务有限责任公司",
+      "teamLeader": "北仑-虹信-孙龙龙",
+      "projectManager": "何增峰",
+      "projectManagerEmail": "286337570@qq.com",
+      "admin": "周景远",
+      "adminEmail": "",
+      "supervisorName": "黄一冠",
+      "supervisorEmail": ""
+    },
+    {
+      "sourceSheet": "Sheet2",
+      "area": "北仑",
+      "company": "武汉虹信技术服务有限责任公司",
+      "teamLeader": "北仑-虹信-周利",
+      "projectManager": "何增峰",
+      "projectManagerEmail": "286337570@qq.com",
+      "admin": "周景远",
+      "adminEmail": "",
+      "supervisorName": "黄一冠",
+      "supervisorEmail": ""
+    }
+  ],
+  "reportingTeams": [
+    {
+      "sourceSheet": "Sheet3",
+      "area": "象山",
+      "company": "杭州纵横通信股份有限公司",
+      "reportedName": "象山-纵横-汪天诺"
+    },
+    {
+      "sourceSheet": "Sheet3",
+      "area": "象山",
+      "company": "杭州纵横通信股份有限公司",
+      "reportedName": "象山-纵横-张映林"
+    },
+    {
+      "sourceSheet": "Sheet3",
+      "area": "奉化",
+      "company": "杭州纵横通信股份有限公司",
+      "reportedName": "奉化-纵横-朱明福"
+    },
+    {
+      "sourceSheet": "Sheet3",
+      "area": "奉化",
+      "company": "杭州纵横通信股份有限公司",
+      "reportedName": "奉化-纵横-卢本俊"
+    },
+    {
+      "sourceSheet": "Sheet3",
+      "area": "宁海",
+      "company": "杭州纵横通信股份有限公司",
+      "reportedName": "宁海-纵横-黎禹宏"
+    },
+    {
+      "sourceSheet": "Sheet3",
+      "area": "宁海",
+      "company": "杭州纵横通信股份有限公司",
+      "reportedName": "宁海-纵横-黄帅"
+    },
+    {
+      "sourceSheet": "Sheet3",
+      "area": "鄞州",
+      "company": "嘉环科技股份有限公司",
+      "reportedName": "鄞州-嘉环-高昌光"
+    },
+    {
+      "sourceSheet": "Sheet3",
+      "area": "鄞州",
+      "company": "嘉环科技股份有限公司",
+      "reportedName": "鄞州-嘉环-陈宏东"
+    },
+    {
+      "sourceSheet": "Sheet3",
+      "area": "鄞州",
+      "company": "嘉环科技股份有限公司",
+      "reportedName": "鄞州-嘉环-张建尧"
+    },
+    {
+      "sourceSheet": "Sheet3",
+      "area": "鄞州",
+      "company": "嘉环科技股份有限公司",
+      "reportedName": "鄞州-嘉环-杨可可"
+    },
+    {
+      "sourceSheet": "Sheet3",
+      "area": "鄞州",
+      "company": "嘉环科技股份有限公司",
+      "reportedName": "鄞州-嘉环-蒋劲松"
+    },
+    {
+      "sourceSheet": "Sheet3",
+      "area": "海曙",
+      "company": "嘉环科技股份有限公司",
+      "reportedName": "海曙-嘉环-代皖皖"
+    },
+    {
+      "sourceSheet": "Sheet3",
+      "area": "海曙",
+      "company": "嘉环科技股份有限公司",
+      "reportedName": "海曙-嘉环-李飞跃"
+    },
+    {
+      "sourceSheet": "Sheet3",
+      "area": "海曙",
+      "company": "嘉环科技股份有限公司",
+      "reportedName": "海曙-嘉环-宛敏飞"
+    },
+    {
+      "sourceSheet": "Sheet3",
+      "area": "海曙",
+      "company": "嘉环科技股份有限公司",
+      "reportedName": "海曙-嘉环-蹇正权"
+    },
+    {
+      "sourceSheet": "Sheet3",
+      "area": "海曙",
+      "company": "嘉环科技股份有限公司",
+      "reportedName": "海曙-嘉环-常锦林"
+    },
+    {
+      "sourceSheet": "Sheet3",
+      "area": "余姚",
+      "company": "润建股份有限公司",
+      "reportedName": "余姚-润建-姚中平"
+    },
+    {
+      "sourceSheet": "Sheet3",
+      "area": "余姚",
+      "company": "润建股份有限公司",
+      "reportedName": "余姚-润建-袁隆豪"
+    },
+    {
+      "sourceSheet": "Sheet3",
+      "area": "余姚",
+      "company": "润建股份有限公司",
+      "reportedName": "余姚-润建-郭邦辉"
+    },
+    {
+      "sourceSheet": "Sheet3",
+      "area": "江北",
+      "company": "武汉虹信技术服务有限责任公司",
+      "reportedName": "江北-虹信-王璐"
+    },
+    {
+      "sourceSheet": "Sheet3",
+      "area": "江北",
+      "company": "武汉虹信技术服务有限责任公司",
+      "reportedName": "江北-虹信-张三新"
+    },
+    {
+      "sourceSheet": "Sheet3",
+      "area": "江北",
+      "company": "武汉虹信技术服务有限责任公司",
+      "reportedName": "江北-虹信-季伊昌"
+    },
+    {
+      "sourceSheet": "Sheet3",
+      "area": "镇海",
+      "company": "武汉虹信技术服务有限责任公司",
+      "reportedName": "镇海-虹信-王顺利"
+    },
+    {
+      "sourceSheet": "Sheet3",
+      "area": "镇海",
+      "company": "武汉虹信技术服务有限责任公司",
+      "reportedName": "镇海-虹信-杨勇波"
+    },
+    {
+      "sourceSheet": "Sheet3",
+      "area": "镇海",
+      "company": "武汉虹信技术服务有限责任公司",
+      "reportedName": "镇海-虹信-任松林"
+    },
+    {
+      "sourceSheet": "Sheet3",
+      "area": "慈溪",
+      "company": "润建股份有限公司",
+      "reportedName": "慈溪-润建-周建军"
+    },
+    {
+      "sourceSheet": "Sheet3",
+      "area": "慈溪",
+      "company": "润建股份有限公司",
+      "reportedName": "慈溪-润建-来慧彬"
+    },
+    {
+      "sourceSheet": "Sheet3",
+      "area": "慈溪",
+      "company": "润建股份有限公司",
+      "reportedName": "慈溪-润建-杜林"
+    },
+    {
+      "sourceSheet": "Sheet3",
+      "area": "慈溪",
+      "company": "润建股份有限公司",
+      "reportedName": "慈溪-润建-李金华"
+    },
+    {
+      "sourceSheet": "Sheet3",
+      "area": "慈溪",
+      "company": "润建股份有限公司",
+      "reportedName": "慈溪-润建-余志"
+    },
+    {
+      "sourceSheet": "Sheet3",
+      "area": "慈溪",
+      "company": "润建股份有限公司",
+      "reportedName": "慈溪-润建-唐静松"
+    },
+    {
+      "sourceSheet": "Sheet3",
+      "area": "北仑",
+      "company": "武汉虹信技术服务有限责任公司",
+      "reportedName": "北仑-虹信-周标"
+    },
+    {
+      "sourceSheet": "Sheet3",
+      "area": "北仑",
+      "company": "武汉虹信技术服务有限责任公司",
+      "reportedName": "北仑-虹信-孙龙龙"
+    },
+    {
+      "sourceSheet": "Sheet3",
+      "area": "北仑",
+      "company": "武汉虹信技术服务有限责任公司",
+      "reportedName": "北仑-虹信-周利"
+    }
+  ]
+}

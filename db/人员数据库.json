@@ -1,0 +1,3872 @@
+{
+  "generatedAt": "2026-04-02 23:38:59 +08:00",
+  "sourceFiles": [
+    "db/施工队伍映射关系.json",
+    "db/监理数据库.json"
+  ],
+  "personCount": 116,
+  "schemaVersion": "v5",
+  "mergeRule": "按单元格合并范围精确取值 + 按 姓名+区域+单位 归并",
+  "people": [
+    {
+      "personKey": "北仑-虹信-孙龙龙__北仑__武汉虹信技术服务有限责任公司",
+      "name": "北仑-虹信-孙龙龙",
+      "areas": [
+        "北仑"
+      ],
+      "companies": [
+        "武汉虹信技术服务有限责任公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "北仑-虹信-孙龙龙"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "北仑|武汉虹信技术服务有限责任公司|何增峰"
+      ],
+      "adminOf": [
+        "北仑|武汉虹信技术服务有限责任公司|周景远"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "北仑-虹信-周标__北仑__武汉虹信技术服务有限责任公司",
+      "name": "北仑-虹信-周标",
+      "areas": [
+        "北仑"
+      ],
+      "companies": [
+        "武汉虹信技术服务有限责任公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "北仑-虹信-周标"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "北仑|武汉虹信技术服务有限责任公司|何增峰"
+      ],
+      "adminOf": [
+        "北仑|武汉虹信技术服务有限责任公司|周景远"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "北仑-虹信-周利__北仑__武汉虹信技术服务有限责任公司",
+      "name": "北仑-虹信-周利",
+      "areas": [
+        "北仑"
+      ],
+      "companies": [
+        "武汉虹信技术服务有限责任公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "北仑-虹信-周利"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "北仑|武汉虹信技术服务有限责任公司|何增峰"
+      ],
+      "adminOf": [
+        "北仑|武汉虹信技术服务有限责任公司|周景远"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "北仑-纵横-王师友__北仑__杭州纵横通信股份有限公司",
+      "name": "北仑-纵横-王师友",
+      "areas": [
+        "北仑"
+      ],
+      "companies": [
+        "杭州纵横通信股份有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "北仑-纵横-王师友"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "北仑|杭州纵横通信股份有限公司|孙秀君"
+      ],
+      "adminOf": [
+        "北仑|杭州纵横通信股份有限公司|沃争力"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "曹炳鑫__海曙__嘉环科技股份有限公司",
+      "name": "曹炳鑫",
+      "areas": [
+        "海曙"
+      ],
+      "companies": [
+        "嘉环科技股份有限公司"
+      ],
+      "roles": [
+        "监理人员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "海曙-嘉环-代皖皖",
+        "海曙-嘉环-李飞跃",
+        "海曙-嘉环-宛敏飞",
+        "海曙-嘉环-蹇正权",
+        "海曙-嘉环-常锦林"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "已补充监理姓名",
+      "sources": [
+        "监理数据库.json"
+      ]
+    },
+    {
+      "personKey": "陈彬彬__奉化__广脉科技股份有限公司",
+      "name": "陈彬彬",
+      "areas": [
+        "奉化"
+      ],
+      "companies": [
+        "广脉科技股份有限公司"
+      ],
+      "roles": [
+        "项目经理"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "奉化-广脉-艾广宽",
+        "奉化-广脉-成思"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [
+        "13732489004@139.com"
+      ],
+      "notes": [],
+      "status": "部分补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "陈彬彬__奉化__杭州纵横通信股份有限公司",
+      "name": "陈彬彬",
+      "areas": [
+        "奉化"
+      ],
+      "companies": [
+        "杭州纵横通信股份有限公司"
+      ],
+      "roles": [
+        "项目经理"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "奉化-纵横-朱明福",
+        "奉化-纵横-卢本俊"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [
+        "13732489004@139.com"
+      ],
+      "notes": [],
+      "status": "部分补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "陈春华__象山__浙江八方电信有限公司",
+      "name": "陈春华",
+      "areas": [
+        "象山"
+      ],
+      "companies": [
+        "浙江八方电信有限公司"
+      ],
+      "roles": [
+        "项目经理"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "象山-八方-杨则波"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [
+        "18858241522@139.com"
+      ],
+      "notes": [],
+      "status": "部分补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "陈锋__江北__广脉科技股份有限公司",
+      "name": "陈锋",
+      "areas": [
+        "江北"
+      ],
+      "companies": [
+        "广脉科技股份有限公司"
+      ],
+      "roles": [
+        "监理人员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "江北-广脉-谢陆军",
+        "江北-广脉-尹有财",
+        "江北-广脉-李德超"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "已补充监理姓名",
+      "sources": [
+        "监理数据库.json"
+      ]
+    },
+    {
+      "personKey": "陈锋__江北__武汉虹信技术服务有限责任公司",
+      "name": "陈锋",
+      "areas": [
+        "江北"
+      ],
+      "companies": [
+        "武汉虹信技术服务有限责任公司"
+      ],
+      "roles": [
+        "监理人员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "江北-虹信-王璐",
+        "江北-虹信-张三新",
+        "江北-虹信-季伊昌"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "已补充监理姓名",
+      "sources": [
+        "监理数据库.json"
+      ]
+    },
+    {
+      "personKey": "陈恺__奉化__杭州纵横通信股份有限公司",
+      "name": "陈恺",
+      "areas": [
+        "奉化"
+      ],
+      "companies": [
+        "杭州纵横通信股份有限公司"
+      ],
+      "roles": [
+        "管理员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "奉化-纵横-朱明福",
+        "奉化-纵横-卢本俊"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "慈溪-润建-杜林__慈溪__润建股份有限公司",
+      "name": "慈溪-润建-杜林",
+      "areas": [
+        "慈溪"
+      ],
+      "companies": [
+        "润建股份有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "慈溪-润建-杜林"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "慈溪|润建股份有限公司|吴志兵"
+      ],
+      "adminOf": [
+        "慈溪|润建股份有限公司|胡立茂"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "慈溪-润建-来慧彬__慈溪__润建股份有限公司",
+      "name": "慈溪-润建-来慧彬",
+      "areas": [
+        "慈溪"
+      ],
+      "companies": [
+        "润建股份有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "慈溪-润建-来慧彬"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "慈溪|润建股份有限公司|吴志兵"
+      ],
+      "adminOf": [
+        "慈溪|润建股份有限公司|胡立茂"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "慈溪-润建-李金华__慈溪__润建股份有限公司",
+      "name": "慈溪-润建-李金华",
+      "areas": [
+        "慈溪"
+      ],
+      "companies": [
+        "润建股份有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "慈溪-润建-李金华"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "慈溪|润建股份有限公司|吴志兵"
+      ],
+      "adminOf": [
+        "慈溪|润建股份有限公司|胡立茂"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "慈溪-润建-唐静松__慈溪__润建股份有限公司",
+      "name": "慈溪-润建-唐静松",
+      "areas": [
+        "慈溪"
+      ],
+      "companies": [
+        "润建股份有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "慈溪-润建-唐静松"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "慈溪|润建股份有限公司|吴志兵"
+      ],
+      "adminOf": [
+        "慈溪|润建股份有限公司|胡立茂"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "慈溪-润建-余志__慈溪__润建股份有限公司",
+      "name": "慈溪-润建-余志",
+      "areas": [
+        "慈溪"
+      ],
+      "companies": [
+        "润建股份有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "慈溪-润建-余志"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "慈溪|润建股份有限公司|吴志兵"
+      ],
+      "adminOf": [
+        "慈溪|润建股份有限公司|胡立茂"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "慈溪-润建-周建军__慈溪__润建股份有限公司",
+      "name": "慈溪-润建-周建军",
+      "areas": [
+        "慈溪"
+      ],
+      "companies": [
+        "润建股份有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "慈溪-润建-周建军"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "慈溪|润建股份有限公司|吴志兵"
+      ],
+      "adminOf": [
+        "慈溪|润建股份有限公司|胡立茂"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "慈溪-浙天-蒋明伟__慈溪__浙江浙天通信工程有限公司",
+      "name": "慈溪-浙天-蒋明伟",
+      "areas": [
+        "慈溪"
+      ],
+      "companies": [
+        "浙江浙天通信工程有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "慈溪-浙天-蒋明伟"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "慈溪|浙江浙天通信工程有限公司|刘玉军"
+      ],
+      "adminOf": [
+        "慈溪|浙江浙天通信工程有限公司|史琦"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "慈溪-浙天-孙明珠__慈溪__浙江浙天通信工程有限公司",
+      "name": "慈溪-浙天-孙明珠",
+      "areas": [
+        "慈溪"
+      ],
+      "companies": [
+        "浙江浙天通信工程有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "慈溪-浙天-孙明珠"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "慈溪|浙江浙天通信工程有限公司|刘玉军"
+      ],
+      "adminOf": [
+        "慈溪|浙江浙天通信工程有限公司|史琦"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "慈溪-浙天-王宇__慈溪__浙江浙天通信工程有限公司",
+      "name": "慈溪-浙天-王宇",
+      "areas": [
+        "慈溪"
+      ],
+      "companies": [
+        "浙江浙天通信工程有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "慈溪-浙天-王宇"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "慈溪|浙江浙天通信工程有限公司|刘玉军"
+      ],
+      "adminOf": [
+        "慈溪|浙江浙天通信工程有限公司|史琦"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "丁锴__江北__广脉科技股份有限公司",
+      "name": "丁锴",
+      "areas": [
+        "江北"
+      ],
+      "companies": [
+        "广脉科技股份有限公司"
+      ],
+      "roles": [
+        "管理员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "江北-广脉-谢陆军",
+        "江北-广脉-尹有财",
+        "江北-广脉-李德超"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "丁锴__江北__武汉虹信技术服务有限责任公司",
+      "name": "丁锴",
+      "areas": [
+        "江北"
+      ],
+      "companies": [
+        "武汉虹信技术服务有限责任公司"
+      ],
+      "roles": [
+        "管理员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "江北-虹信-王璐",
+        "江北-虹信-张三新",
+        "江北-虹信-季伊昌"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "段言__镇海__浙江浙天通信工程有限公司",
+      "name": "段言",
+      "areas": [
+        "镇海"
+      ],
+      "companies": [
+        "浙江浙天通信工程有限公司"
+      ],
+      "roles": [
+        "项目经理"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "镇海-浙天-郑忠华"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [
+        "137815369@qq.com"
+      ],
+      "notes": [],
+      "status": "部分补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "方祺__海曙__广脉科技股份有限公司",
+      "name": "方祺",
+      "areas": [
+        "海曙"
+      ],
+      "companies": [
+        "广脉科技股份有限公司"
+      ],
+      "roles": [
+        "项目经理"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "海曙-广脉-韩贺山",
+        "海曙-广脉-刘理想"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [
+        "1318000531@qq.com"
+      ],
+      "notes": [],
+      "status": "部分补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ],
+      "groupIds": [
+        "0146025635081631705846"
+      ],
+      "dingtalkNames": [
+        "方祺"
+      ]
+    },
+    {
+      "personKey": "奉化-广脉-艾广宽__奉化__广脉科技股份有限公司",
+      "name": "奉化-广脉-艾广宽",
+      "areas": [
+        "奉化"
+      ],
+      "companies": [
+        "广脉科技股份有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "奉化-广脉-艾广宽"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "奉化|广脉科技股份有限公司|陈彬彬"
+      ],
+      "adminOf": [
+        "奉化|广脉科技股份有限公司|王洪波"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "奉化-广脉-成思__奉化__广脉科技股份有限公司",
+      "name": "奉化-广脉-成思",
+      "areas": [
+        "奉化"
+      ],
+      "companies": [
+        "广脉科技股份有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "奉化-广脉-成思"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "奉化|广脉科技股份有限公司|陈彬彬"
+      ],
+      "adminOf": [
+        "奉化|广脉科技股份有限公司|王洪波"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "奉化-纵横-卢本俊__奉化__杭州纵横通信股份有限公司",
+      "name": "奉化-纵横-卢本俊",
+      "areas": [
+        "奉化"
+      ],
+      "companies": [
+        "杭州纵横通信股份有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "奉化-纵横-卢本俊"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "奉化|杭州纵横通信股份有限公司|陈彬彬"
+      ],
+      "adminOf": [
+        "奉化|杭州纵横通信股份有限公司|陈恺"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "奉化-纵横-朱明福__奉化__杭州纵横通信股份有限公司",
+      "name": "奉化-纵横-朱明福",
+      "areas": [
+        "奉化"
+      ],
+      "companies": [
+        "杭州纵横通信股份有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "奉化-纵横-朱明福"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "奉化|杭州纵横通信股份有限公司|陈彬彬"
+      ],
+      "adminOf": [
+        "奉化|杭州纵横通信股份有限公司|陈恺"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "干狄晶__余姚__润建股份有限公司",
+      "name": "干狄晶",
+      "areas": [
+        "余姚"
+      ],
+      "companies": [
+        "润建股份有限公司"
+      ],
+      "roles": [
+        "管理员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "余姚-润建-姚中平",
+        "余姚-润建-袁隆豪",
+        "余姚-润建-郭邦辉"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "海曙-广脉-韩贺山__海曙__广脉科技股份有限公司",
+      "name": "海曙-广脉-韩贺山",
+      "areas": [
+        "海曙"
+      ],
+      "companies": [
+        "广脉科技股份有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "海曙-广脉-韩贺山"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "海曙|广脉科技股份有限公司|方祺"
+      ],
+      "adminOf": [
+        "海曙|广脉科技股份有限公司|李亚洲"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "海曙-广脉-刘理想__海曙__广脉科技股份有限公司",
+      "name": "海曙-广脉-刘理想",
+      "areas": [
+        "海曙"
+      ],
+      "companies": [
+        "广脉科技股份有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "海曙-广脉-刘理想"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "海曙|广脉科技股份有限公司|方祺"
+      ],
+      "adminOf": [
+        "海曙|广脉科技股份有限公司|李亚洲"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "海曙-嘉环-常锦林__海曙__嘉环科技股份有限公司",
+      "name": "海曙-嘉环-常锦林",
+      "areas": [
+        "海曙"
+      ],
+      "companies": [
+        "嘉环科技股份有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "海曙-嘉环-常锦林"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "海曙|嘉环科技股份有限公司|史磊浩"
+      ],
+      "adminOf": [
+        "海曙|嘉环科技股份有限公司|谢云斌"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "海曙-嘉环-代皖皖__海曙__嘉环科技股份有限公司",
+      "name": "海曙-嘉环-代皖皖",
+      "areas": [
+        "海曙"
+      ],
+      "companies": [
+        "嘉环科技股份有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "海曙-嘉环-代皖皖"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "海曙|嘉环科技股份有限公司|史磊浩"
+      ],
+      "adminOf": [
+        "海曙|嘉环科技股份有限公司|谢云斌"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "海曙-嘉环-蹇正权__海曙__嘉环科技股份有限公司",
+      "name": "海曙-嘉环-蹇正权",
+      "areas": [
+        "海曙"
+      ],
+      "companies": [
+        "嘉环科技股份有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "海曙-嘉环-蹇正权"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "海曙|嘉环科技股份有限公司|史磊浩"
+      ],
+      "adminOf": [
+        "海曙|嘉环科技股份有限公司|谢云斌"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "海曙-嘉环-李飞跃__海曙__嘉环科技股份有限公司",
+      "name": "海曙-嘉环-李飞跃",
+      "areas": [
+        "海曙"
+      ],
+      "companies": [
+        "嘉环科技股份有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "海曙-嘉环-李飞跃"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "海曙|嘉环科技股份有限公司|史磊浩"
+      ],
+      "adminOf": [
+        "海曙|嘉环科技股份有限公司|谢云斌"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "海曙-嘉环-宛敏飞__海曙__嘉环科技股份有限公司",
+      "name": "海曙-嘉环-宛敏飞",
+      "areas": [
+        "海曙"
+      ],
+      "companies": [
+        "嘉环科技股份有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "海曙-嘉环-宛敏飞"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "海曙|嘉环科技股份有限公司|史磊浩"
+      ],
+      "adminOf": [
+        "海曙|嘉环科技股份有限公司|谢云斌"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "韩路阳__余姚__南京铁马信息技术有限公司",
+      "name": "韩路阳",
+      "areas": [
+        "余姚"
+      ],
+      "companies": [
+        "南京铁马信息技术有限公司"
+      ],
+      "roles": [
+        "监理人员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "余姚-铁马-梁启坤",
+        "余姚-铁马-贺金锐",
+        "余姚-铁马-廖建军"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "已补充监理姓名",
+      "sources": [
+        "监理数据库.json"
+      ]
+    },
+    {
+      "personKey": "何方毅__宁海__浙江八方电信有限公司",
+      "name": "何方毅",
+      "areas": [
+        "宁海"
+      ],
+      "companies": [
+        "浙江八方电信有限公司"
+      ],
+      "roles": [
+        "管理员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "宁海-八方-唐少剑",
+        "宁海-八方-楼琨珂",
+        "宁海-八方-李斌",
+        "宁海-八方-孙海利"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "何建刚__余姚__润建股份有限公司",
+      "name": "何建刚",
+      "areas": [
+        "余姚"
+      ],
+      "companies": [
+        "润建股份有限公司"
+      ],
+      "roles": [
+        "项目经理"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "余姚-润建-姚中平",
+        "余姚-润建-袁隆豪",
+        "余姚-润建-郭邦辉"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [
+        "13958356858@139.com"
+      ],
+      "notes": [],
+      "status": "部分补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "何增峰__北仑__武汉虹信技术服务有限责任公司",
+      "name": "何增峰",
+      "areas": [
+        "北仑"
+      ],
+      "companies": [
+        "武汉虹信技术服务有限责任公司"
+      ],
+      "roles": [
+        "项目经理"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "北仑-虹信-周标",
+        "北仑-虹信-孙龙龙",
+        "北仑-虹信-周利"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [
+        "286337570@qq.com"
+      ],
+      "notes": [],
+      "status": "部分补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "何增峰__江北__武汉虹信技术服务有限责任公司",
+      "name": "何增峰",
+      "areas": [
+        "江北"
+      ],
+      "companies": [
+        "武汉虹信技术服务有限责任公司"
+      ],
+      "roles": [
+        "项目经理"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "江北-虹信-王璐",
+        "江北-虹信-张三新",
+        "江北-虹信-季伊昌"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [
+        "286337570@qq.com"
+      ],
+      "notes": [],
+      "status": "部分补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "何增峰__镇海__武汉虹信技术服务有限责任公司",
+      "name": "何增峰",
+      "areas": [
+        "镇海"
+      ],
+      "companies": [
+        "武汉虹信技术服务有限责任公司"
+      ],
+      "roles": [
+        "项目经理"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "镇海-虹信-王顺利",
+        "镇海-虹信-杨勇波",
+        "镇海-虹信-任松林"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [
+        "286337570@qq.com"
+      ],
+      "notes": [],
+      "status": "部分补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "胡立茂__慈溪__润建股份有限公司",
+      "name": "胡立茂",
+      "areas": [
+        "慈溪"
+      ],
+      "companies": [
+        "润建股份有限公司"
+      ],
+      "roles": [
+        "管理员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "慈溪-润建-周建军",
+        "慈溪-润建-来慧彬",
+        "慈溪-润建-杜林",
+        "慈溪-润建-李金华",
+        "慈溪-润建-余志",
+        "慈溪-润建-唐静松"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "胡岳杰__慈溪__浙江浙天通信工程有限公司",
+      "name": "胡岳杰",
+      "areas": [
+        "慈溪"
+      ],
+      "companies": [
+        "浙江浙天通信工程有限公司"
+      ],
+      "roles": [
+        "监理人员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "慈溪-浙天-孙明珠",
+        "慈溪-浙天-王宇",
+        "慈溪-浙天-蒋明伟"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "已补充监理姓名",
+      "sources": [
+        "监理数据库.json"
+      ]
+    },
+    {
+      "personKey": "黄立新__余姚__南京铁马信息技术有限公司",
+      "name": "黄立新",
+      "areas": [
+        "余姚"
+      ],
+      "companies": [
+        "南京铁马信息技术有限公司"
+      ],
+      "roles": [
+        "管理员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "余姚-铁马-梁启坤",
+        "余姚-铁马-贺金锐",
+        "余姚-铁马-廖建军"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "黄一冠__北仑__杭州纵横通信股份有限公司",
+      "name": "黄一冠",
+      "areas": [
+        "北仑"
+      ],
+      "companies": [
+        "杭州纵横通信股份有限公司"
+      ],
+      "roles": [
+        "监理人员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "北仑-纵横-王师友"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "已补充监理姓名",
+      "sources": [
+        "监理数据库.json"
+      ]
+    },
+    {
+      "personKey": "黄一冠__北仑__武汉虹信技术服务有限责任公司",
+      "name": "黄一冠",
+      "areas": [
+        "北仑"
+      ],
+      "companies": [
+        "武汉虹信技术服务有限责任公司"
+      ],
+      "roles": [
+        "监理人员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "北仑-虹信-周标",
+        "北仑-虹信-孙龙龙",
+        "北仑-虹信-周利"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "已补充监理姓名",
+      "sources": [
+        "监理数据库.json"
+      ]
+    },
+    {
+      "personKey": "江北-广脉-李德超__江北__广脉科技股份有限公司",
+      "name": "江北-广脉-李德超",
+      "areas": [
+        "江北"
+      ],
+      "companies": [
+        "广脉科技股份有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "江北-广脉-李德超"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "江北|广脉科技股份有限公司|沈华松"
+      ],
+      "adminOf": [
+        "江北|广脉科技股份有限公司|丁锴"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "江北-广脉-谢陆军__江北__广脉科技股份有限公司",
+      "name": "江北-广脉-谢陆军",
+      "areas": [
+        "江北"
+      ],
+      "companies": [
+        "广脉科技股份有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "江北-广脉-谢陆军"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "江北|广脉科技股份有限公司|沈华松"
+      ],
+      "adminOf": [
+        "江北|广脉科技股份有限公司|丁锴"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "江北-广脉-尹有财__江北__广脉科技股份有限公司",
+      "name": "江北-广脉-尹有财",
+      "areas": [
+        "江北"
+      ],
+      "companies": [
+        "广脉科技股份有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "江北-广脉-尹有财"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "江北|广脉科技股份有限公司|沈华松"
+      ],
+      "adminOf": [
+        "江北|广脉科技股份有限公司|丁锴"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "江北-虹信-季伊昌__江北__武汉虹信技术服务有限责任公司",
+      "name": "江北-虹信-季伊昌",
+      "areas": [
+        "江北"
+      ],
+      "companies": [
+        "武汉虹信技术服务有限责任公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "江北-虹信-季伊昌"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "江北|武汉虹信技术服务有限责任公司|何增峰"
+      ],
+      "adminOf": [
+        "江北|武汉虹信技术服务有限责任公司|丁锴"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "江北-虹信-王璐__江北__武汉虹信技术服务有限责任公司",
+      "name": "江北-虹信-王璐",
+      "areas": [
+        "江北"
+      ],
+      "companies": [
+        "武汉虹信技术服务有限责任公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "江北-虹信-王璐"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "江北|武汉虹信技术服务有限责任公司|何增峰"
+      ],
+      "adminOf": [
+        "江北|武汉虹信技术服务有限责任公司|丁锴"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "江北-虹信-张三新__江北__武汉虹信技术服务有限责任公司",
+      "name": "江北-虹信-张三新",
+      "areas": [
+        "江北"
+      ],
+      "companies": [
+        "武汉虹信技术服务有限责任公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "江北-虹信-张三新"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "江北|武汉虹信技术服务有限责任公司|何增峰"
+      ],
+      "adminOf": [
+        "江北|武汉虹信技术服务有限责任公司|丁锴"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "蒋顺宝__奉化__广脉科技股份有限公司",
+      "name": "蒋顺宝",
+      "areas": [
+        "奉化"
+      ],
+      "companies": [
+        "广脉科技股份有限公司"
+      ],
+      "roles": [
+        "监理人员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "奉化-广脉-艾广宽",
+        "奉化-广脉-成思"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "已补充监理姓名",
+      "sources": [
+        "监理数据库.json"
+      ]
+    },
+    {
+      "personKey": "蒋顺宝__奉化__杭州纵横通信股份有限公司",
+      "name": "蒋顺宝",
+      "areas": [
+        "奉化"
+      ],
+      "companies": [
+        "杭州纵横通信股份有限公司"
+      ],
+      "roles": [
+        "监理人员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "奉化-纵横-朱明福",
+        "奉化-纵横-卢本俊"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "已补充监理姓名",
+      "sources": [
+        "监理数据库.json"
+      ]
+    },
+    {
+      "personKey": "李亚洲__海曙__广脉科技股份有限公司",
+      "name": "李亚洲",
+      "areas": [
+        "海曙"
+      ],
+      "companies": [
+        "广脉科技股份有限公司"
+      ],
+      "roles": [
+        "管理员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "海曙-广脉-韩贺山",
+        "海曙-广脉-刘理想"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "刘玉军__慈溪__浙江浙天通信工程有限公司",
+      "name": "刘玉军",
+      "areas": [
+        "慈溪"
+      ],
+      "companies": [
+        "浙江浙天通信工程有限公司"
+      ],
+      "roles": [
+        "项目经理"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "慈溪-浙天-孙明珠",
+        "慈溪-浙天-王宇",
+        "慈溪-浙天-蒋明伟"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [
+        "15058073724@139.com"
+      ],
+      "notes": [],
+      "status": "部分补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "娄胜__宁海__杭州纵横通信股份有限公司",
+      "name": "娄胜",
+      "areas": [
+        "宁海"
+      ],
+      "companies": [
+        "杭州纵横通信股份有限公司"
+      ],
+      "roles": [
+        "管理员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "宁海-纵横-黎禹宏",
+        "宁海-纵横-黄帅"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "马伟康__鄞州__嘉环科技股份有限公司",
+      "name": "马伟康",
+      "areas": [
+        "鄞州"
+      ],
+      "companies": [
+        "嘉环科技股份有限公司"
+      ],
+      "roles": [
+        "管理员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "鄞州-嘉环-高昌光",
+        "鄞州-嘉环-陈宏东",
+        "鄞州-嘉环-张建尧",
+        "鄞州-嘉环-杨可可",
+        "鄞州-嘉环-蒋劲松"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "马要发__象山__杭州纵横通信股份有限公司",
+      "name": "马要发",
+      "areas": [
+        "象山"
+      ],
+      "companies": [
+        "杭州纵横通信股份有限公司"
+      ],
+      "roles": [
+        "项目经理"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "象山-纵横-汪天诺",
+        "象山-纵横-张映林"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [
+        "13957437671@139.com"
+      ],
+      "notes": [],
+      "status": "部分补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "苗青杰__镇海__武汉虹信技术服务有限责任公司",
+      "name": "苗青杰",
+      "areas": [
+        "镇海"
+      ],
+      "companies": [
+        "武汉虹信技术服务有限责任公司"
+      ],
+      "roles": [
+        "管理员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "镇海-虹信-王顺利",
+        "镇海-虹信-杨勇波",
+        "镇海-虹信-任松林"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "苗青杰__镇海__浙江浙天通信工程有限公司",
+      "name": "苗青杰",
+      "areas": [
+        "镇海"
+      ],
+      "companies": [
+        "浙江浙天通信工程有限公司"
+      ],
+      "roles": [
+        "管理员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "镇海-浙天-郑忠华"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "宁海-八方-李斌__宁海__浙江八方电信有限公司",
+      "name": "宁海-八方-李斌",
+      "areas": [
+        "宁海"
+      ],
+      "companies": [
+        "浙江八方电信有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "宁海-八方-李斌"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "宁海|浙江八方电信有限公司|周亮"
+      ],
+      "adminOf": [
+        "宁海|浙江八方电信有限公司|何方毅"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "宁海-八方-楼琨珂__宁海__浙江八方电信有限公司",
+      "name": "宁海-八方-楼琨珂",
+      "areas": [
+        "宁海"
+      ],
+      "companies": [
+        "浙江八方电信有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "宁海-八方-楼琨珂"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "宁海|浙江八方电信有限公司|周亮"
+      ],
+      "adminOf": [
+        "宁海|浙江八方电信有限公司|何方毅"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "宁海-八方-孙海利__宁海__浙江八方电信有限公司",
+      "name": "宁海-八方-孙海利",
+      "areas": [
+        "宁海"
+      ],
+      "companies": [
+        "浙江八方电信有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "宁海-八方-孙海利"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "宁海|浙江八方电信有限公司|周亮"
+      ],
+      "adminOf": [
+        "宁海|浙江八方电信有限公司|何方毅"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "宁海-八方-唐少剑__宁海__浙江八方电信有限公司",
+      "name": "宁海-八方-唐少剑",
+      "areas": [
+        "宁海"
+      ],
+      "companies": [
+        "浙江八方电信有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "宁海-八方-唐少剑"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "宁海|浙江八方电信有限公司|周亮"
+      ],
+      "adminOf": [
+        "宁海|浙江八方电信有限公司|何方毅"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "宁海-纵横-黄帅__宁海__杭州纵横通信股份有限公司",
+      "name": "宁海-纵横-黄帅",
+      "areas": [
+        "宁海"
+      ],
+      "companies": [
+        "杭州纵横通信股份有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "宁海-纵横-黄帅"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "宁海|杭州纵横通信股份有限公司|汪志华"
+      ],
+      "adminOf": [
+        "宁海|杭州纵横通信股份有限公司|娄胜"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "宁海-纵横-黎禹宏__宁海__杭州纵横通信股份有限公司",
+      "name": "宁海-纵横-黎禹宏",
+      "areas": [
+        "宁海"
+      ],
+      "companies": [
+        "杭州纵横通信股份有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "宁海-纵横-黎禹宏"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "宁海|杭州纵横通信股份有限公司|汪志华"
+      ],
+      "adminOf": [
+        "宁海|杭州纵横通信股份有限公司|娄胜"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "阙鑫泰__镇海__武汉虹信技术服务有限责任公司",
+      "name": "阙鑫泰",
+      "areas": [
+        "镇海"
+      ],
+      "companies": [
+        "武汉虹信技术服务有限责任公司"
+      ],
+      "roles": [
+        "监理人员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "镇海-虹信-王顺利",
+        "镇海-虹信-杨勇波",
+        "镇海-虹信-任松林"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "已补充监理姓名",
+      "sources": [
+        "监理数据库.json"
+      ]
+    },
+    {
+      "personKey": "阙鑫泰__镇海__浙江浙天通信工程有限公司",
+      "name": "阙鑫泰",
+      "areas": [
+        "镇海"
+      ],
+      "companies": [
+        "浙江浙天通信工程有限公司"
+      ],
+      "roles": [
+        "监理人员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "镇海-浙天-郑忠华"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "已补充监理姓名",
+      "sources": [
+        "监理数据库.json"
+      ]
+    },
+    {
+      "personKey": "商王磊__象山__杭州纵横通信股份有限公司",
+      "name": "商王磊",
+      "areas": [
+        "象山"
+      ],
+      "companies": [
+        "杭州纵横通信股份有限公司"
+      ],
+      "roles": [
+        "监理人员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "象山-纵横-汪天诺",
+        "象山-纵横-张映林"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "已补充监理姓名",
+      "sources": [
+        "监理数据库.json"
+      ]
+    },
+    {
+      "personKey": "商王磊__象山__浙江八方电信有限公司",
+      "name": "商王磊",
+      "areas": [
+        "象山"
+      ],
+      "companies": [
+        "浙江八方电信有限公司"
+      ],
+      "roles": [
+        "监理人员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "象山-八方-杨则波"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "已补充监理姓名",
+      "sources": [
+        "监理数据库.json"
+      ]
+    },
+    {
+      "personKey": "沈华松__江北__广脉科技股份有限公司",
+      "name": "沈华松",
+      "areas": [
+        "江北"
+      ],
+      "companies": [
+        "广脉科技股份有限公司"
+      ],
+      "roles": [
+        "项目经理"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "江北-广脉-谢陆军",
+        "江北-广脉-尹有财",
+        "江北-广脉-李德超"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [
+        "13958356955@163.com"
+      ],
+      "notes": [],
+      "status": "部分补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "史磊浩__海曙__嘉环科技股份有限公司",
+      "name": "史磊浩",
+      "areas": [
+        "海曙"
+      ],
+      "companies": [
+        "嘉环科技股份有限公司"
+      ],
+      "roles": [
+        "项目经理"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "海曙-嘉环-代皖皖",
+        "海曙-嘉环-李飞跃",
+        "海曙-嘉环-宛敏飞",
+        "海曙-嘉环-蹇正权",
+        "海曙-嘉环-常锦林"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [
+        "1051479861@qq.com"
+      ],
+      "notes": [],
+      "status": "部分补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "史琦__慈溪__浙江浙天通信工程有限公司",
+      "name": "史琦",
+      "areas": [
+        "慈溪"
+      ],
+      "companies": [
+        "浙江浙天通信工程有限公司"
+      ],
+      "roles": [
+        "管理员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "慈溪-浙天-孙明珠",
+        "慈溪-浙天-王宇",
+        "慈溪-浙天-蒋明伟"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "史晓晓__象山__杭州纵横通信股份有限公司",
+      "name": "史晓晓",
+      "areas": [
+        "象山"
+      ],
+      "companies": [
+        "杭州纵横通信股份有限公司"
+      ],
+      "roles": [
+        "管理员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "象山-纵横-汪天诺",
+        "象山-纵横-张映林"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "孙秀君__北仑__杭州纵横通信股份有限公司",
+      "name": "孙秀君",
+      "areas": [
+        "北仑"
+      ],
+      "companies": [
+        "杭州纵横通信股份有限公司"
+      ],
+      "roles": [
+        "项目经理"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "北仑-纵横-王师友"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [
+        "zkq57460999@163.com"
+      ],
+      "notes": [],
+      "status": "部分补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "童先操__宁海__杭州纵横通信股份有限公司",
+      "name": "童先操",
+      "areas": [
+        "宁海"
+      ],
+      "companies": [
+        "杭州纵横通信股份有限公司"
+      ],
+      "roles": [
+        "监理人员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "宁海-纵横-黎禹宏",
+        "宁海-纵横-黄帅"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "已补充监理姓名",
+      "sources": [
+        "监理数据库.json"
+      ]
+    },
+    {
+      "personKey": "童先操__宁海__浙江八方电信有限公司",
+      "name": "童先操",
+      "areas": [
+        "宁海"
+      ],
+      "companies": [
+        "浙江八方电信有限公司"
+      ],
+      "roles": [
+        "监理人员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "宁海-八方-唐少剑",
+        "宁海-八方-楼琨珂",
+        "宁海-八方-李斌",
+        "宁海-八方-孙海利"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "已补充监理姓名",
+      "sources": [
+        "监理数据库.json"
+      ]
+    },
+    {
+      "personKey": "汪志华__宁海__杭州纵横通信股份有限公司",
+      "name": "汪志华",
+      "areas": [
+        "宁海"
+      ],
+      "companies": [
+        "杭州纵横通信股份有限公司"
+      ],
+      "roles": [
+        "项目经理"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "宁海-纵横-黎禹宏",
+        "宁海-纵横-黄帅"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [
+        "13685876157@139.com"
+      ],
+      "notes": [],
+      "status": "部分补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "王帆__鄞州__嘉环科技股份有限公司",
+      "name": "王帆",
+      "areas": [
+        "鄞州"
+      ],
+      "companies": [
+        "嘉环科技股份有限公司"
+      ],
+      "roles": [
+        "项目经理"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "鄞州-嘉环-高昌光",
+        "鄞州-嘉环-陈宏东",
+        "鄞州-嘉环-张建尧",
+        "鄞州-嘉环-杨可可",
+        "鄞州-嘉环-蒋劲松"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [
+        "13989815252@139.com"
+      ],
+      "notes": [],
+      "status": "部分补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "王洪波__奉化__广脉科技股份有限公司",
+      "name": "王洪波",
+      "areas": [
+        "奉化"
+      ],
+      "companies": [
+        "广脉科技股份有限公司"
+      ],
+      "roles": [
+        "管理员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "奉化-广脉-艾广宽",
+        "奉化-广脉-成思"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "王曼__鄞州__杭州纵横通信股份有限公司",
+      "name": "王曼",
+      "areas": [
+        "鄞州"
+      ],
+      "companies": [
+        "杭州纵横通信股份有限公司"
+      ],
+      "roles": [
+        "项目经理"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "鄞州-纵横-屈俊灿",
+        "鄞州-纵横-杨勇波"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [
+        "245437601@qq.com"
+      ],
+      "notes": [],
+      "status": "部分补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "王亦褀__鄞州__嘉环科技股份有限公司",
+      "name": "王亦褀",
+      "areas": [
+        "鄞州"
+      ],
+      "companies": [
+        "嘉环科技股份有限公司"
+      ],
+      "roles": [
+        "监理人员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "鄞州-嘉环-高昌光",
+        "鄞州-嘉环-陈宏东",
+        "鄞州-嘉环-张建尧",
+        "鄞州-嘉环-杨可可",
+        "鄞州-嘉环-蒋劲松"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "已补充监理姓名",
+      "sources": [
+        "监理数据库.json"
+      ]
+    },
+    {
+      "personKey": "沃争力__北仑__杭州纵横通信股份有限公司",
+      "name": "沃争力",
+      "areas": [
+        "北仑"
+      ],
+      "companies": [
+        "杭州纵横通信股份有限公司"
+      ],
+      "roles": [
+        "管理员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "北仑-纵横-王师友"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "吴恩慈__象山__浙江八方电信有限公司",
+      "name": "吴恩慈",
+      "areas": [
+        "象山"
+      ],
+      "companies": [
+        "浙江八方电信有限公司"
+      ],
+      "roles": [
+        "管理员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "象山-八方-杨则波"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "吴志兵__慈溪__润建股份有限公司",
+      "name": "吴志兵",
+      "areas": [
+        "慈溪"
+      ],
+      "companies": [
+        "润建股份有限公司"
+      ],
+      "roles": [
+        "项目经理"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "慈溪-润建-周建军",
+        "慈溪-润建-来慧彬",
+        "慈溪-润建-杜林",
+        "慈溪-润建-李金华",
+        "慈溪-润建-余志",
+        "慈溪-润建-唐静松"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [
+        "14761936055@139.com"
+      ],
+      "notes": [],
+      "status": "部分补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "象山-八方-杨则波__象山__浙江八方电信有限公司",
+      "name": "象山-八方-杨则波",
+      "areas": [
+        "象山"
+      ],
+      "companies": [
+        "浙江八方电信有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "象山-八方-杨则波"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "象山|浙江八方电信有限公司|陈春华"
+      ],
+      "adminOf": [
+        "象山|浙江八方电信有限公司|吴恩慈"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "象山-纵横-汪天诺__象山__杭州纵横通信股份有限公司",
+      "name": "象山-纵横-汪天诺",
+      "areas": [
+        "象山"
+      ],
+      "companies": [
+        "杭州纵横通信股份有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "象山-纵横-汪天诺"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "象山|杭州纵横通信股份有限公司|马要发"
+      ],
+      "adminOf": [
+        "象山|杭州纵横通信股份有限公司|史晓晓"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "象山-纵横-张映林__象山__杭州纵横通信股份有限公司",
+      "name": "象山-纵横-张映林",
+      "areas": [
+        "象山"
+      ],
+      "companies": [
+        "杭州纵横通信股份有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "象山-纵横-张映林"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "象山|杭州纵横通信股份有限公司|马要发"
+      ],
+      "adminOf": [
+        "象山|杭州纵横通信股份有限公司|史晓晓"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "谢远乐__海曙__广脉科技股份有限公司",
+      "name": "谢远乐",
+      "areas": [
+        "海曙"
+      ],
+      "companies": [
+        "广脉科技股份有限公司"
+      ],
+      "roles": [
+        "监理人员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "海曙-广脉-韩贺山",
+        "海曙-广脉-刘理想"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [
+        "2086810644@qq.com"
+      ],
+      "notes": [],
+      "status": "部分补充",
+      "sources": [
+        "监理数据库.json"
+      ]
+    },
+    {
+      "personKey": "谢云斌__海曙__嘉环科技股份有限公司",
+      "name": "谢云斌",
+      "areas": [
+        "海曙"
+      ],
+      "companies": [
+        "嘉环科技股份有限公司"
+      ],
+      "roles": [
+        "管理员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "海曙-嘉环-代皖皖",
+        "海曙-嘉环-李飞跃",
+        "海曙-嘉环-宛敏飞",
+        "海曙-嘉环-蹇正权",
+        "海曙-嘉环-常锦林"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "叶科杰__慈溪__润建股份有限公司",
+      "name": "叶科杰",
+      "areas": [
+        "慈溪"
+      ],
+      "companies": [
+        "润建股份有限公司"
+      ],
+      "roles": [
+        "监理人员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "慈溪-润建-周建军",
+        "慈溪-润建-来慧彬",
+        "慈溪-润建-杜林",
+        "慈溪-润建-李金华",
+        "慈溪-润建-余志",
+        "慈溪-润建-唐静松"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "已补充监理姓名",
+      "sources": [
+        "监理数据库.json"
+      ]
+    },
+    {
+      "personKey": "叶科杰__余姚__润建股份有限公司",
+      "name": "叶科杰",
+      "areas": [
+        "余姚"
+      ],
+      "companies": [
+        "润建股份有限公司"
+      ],
+      "roles": [
+        "监理人员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "余姚-润建-姚中平",
+        "余姚-润建-袁隆豪",
+        "余姚-润建-郭邦辉"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "已补充监理姓名",
+      "sources": [
+        "监理数据库.json"
+      ]
+    },
+    {
+      "personKey": "鄞州-嘉环-陈宏东__鄞州__嘉环科技股份有限公司",
+      "name": "鄞州-嘉环-陈宏东",
+      "areas": [
+        "鄞州"
+      ],
+      "companies": [
+        "嘉环科技股份有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "鄞州-嘉环-陈宏东"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "鄞州|嘉环科技股份有限公司|王帆"
+      ],
+      "adminOf": [
+        "鄞州|嘉环科技股份有限公司|马伟康"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "鄞州-嘉环-高昌光__鄞州__嘉环科技股份有限公司",
+      "name": "鄞州-嘉环-高昌光",
+      "areas": [
+        "鄞州"
+      ],
+      "companies": [
+        "嘉环科技股份有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "鄞州-嘉环-高昌光"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "鄞州|嘉环科技股份有限公司|王帆"
+      ],
+      "adminOf": [
+        "鄞州|嘉环科技股份有限公司|马伟康"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "鄞州-嘉环-蒋劲松__鄞州__嘉环科技股份有限公司",
+      "name": "鄞州-嘉环-蒋劲松",
+      "areas": [
+        "鄞州"
+      ],
+      "companies": [
+        "嘉环科技股份有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "鄞州-嘉环-蒋劲松"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "鄞州|嘉环科技股份有限公司|王帆"
+      ],
+      "adminOf": [
+        "鄞州|嘉环科技股份有限公司|马伟康"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "鄞州-嘉环-杨可可__鄞州__嘉环科技股份有限公司",
+      "name": "鄞州-嘉环-杨可可",
+      "areas": [
+        "鄞州"
+      ],
+      "companies": [
+        "嘉环科技股份有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "鄞州-嘉环-杨可可"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "鄞州|嘉环科技股份有限公司|王帆"
+      ],
+      "adminOf": [
+        "鄞州|嘉环科技股份有限公司|马伟康"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "鄞州-嘉环-张建尧__鄞州__嘉环科技股份有限公司",
+      "name": "鄞州-嘉环-张建尧",
+      "areas": [
+        "鄞州"
+      ],
+      "companies": [
+        "嘉环科技股份有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "鄞州-嘉环-张建尧"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "鄞州|嘉环科技股份有限公司|王帆"
+      ],
+      "adminOf": [
+        "鄞州|嘉环科技股份有限公司|马伟康"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "鄞州-纵横-屈俊灿__鄞州__杭州纵横通信股份有限公司",
+      "name": "鄞州-纵横-屈俊灿",
+      "areas": [
+        "鄞州"
+      ],
+      "companies": [
+        "杭州纵横通信股份有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "鄞州-纵横-屈俊灿"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "鄞州|杭州纵横通信股份有限公司|王曼"
+      ],
+      "adminOf": [
+        "鄞州|杭州纵横通信股份有限公司|朱昊鹤"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "鄞州-纵横-杨勇波__鄞州__杭州纵横通信股份有限公司",
+      "name": "鄞州-纵横-杨勇波",
+      "areas": [
+        "鄞州"
+      ],
+      "companies": [
+        "杭州纵横通信股份有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "鄞州-纵横-杨勇波"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "鄞州|杭州纵横通信股份有限公司|王曼"
+      ],
+      "adminOf": [
+        "鄞州|杭州纵横通信股份有限公司|朱昊鹤"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "余姚-润建-郭邦辉__余姚__润建股份有限公司",
+      "name": "余姚-润建-郭邦辉",
+      "areas": [
+        "余姚"
+      ],
+      "companies": [
+        "润建股份有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "余姚-润建-郭邦辉"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "余姚|润建股份有限公司|何建刚"
+      ],
+      "adminOf": [
+        "余姚|润建股份有限公司|干狄晶"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "余姚-润建-姚中平__余姚__润建股份有限公司",
+      "name": "余姚-润建-姚中平",
+      "areas": [
+        "余姚"
+      ],
+      "companies": [
+        "润建股份有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "余姚-润建-姚中平"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "余姚|润建股份有限公司|何建刚"
+      ],
+      "adminOf": [
+        "余姚|润建股份有限公司|干狄晶"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "余姚-润建-袁隆豪__余姚__润建股份有限公司",
+      "name": "余姚-润建-袁隆豪",
+      "areas": [
+        "余姚"
+      ],
+      "companies": [
+        "润建股份有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "余姚-润建-袁隆豪"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "余姚|润建股份有限公司|何建刚"
+      ],
+      "adminOf": [
+        "余姚|润建股份有限公司|干狄晶"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "余姚-铁马-贺金锐__余姚__南京铁马信息技术有限公司",
+      "name": "余姚-铁马-贺金锐",
+      "areas": [
+        "余姚"
+      ],
+      "companies": [
+        "南京铁马信息技术有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "余姚-铁马-贺金锐"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "余姚|南京铁马信息技术有限公司|张燊"
+      ],
+      "adminOf": [
+        "余姚|南京铁马信息技术有限公司|黄立新"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "余姚-铁马-梁启坤__余姚__南京铁马信息技术有限公司",
+      "name": "余姚-铁马-梁启坤",
+      "areas": [
+        "余姚"
+      ],
+      "companies": [
+        "南京铁马信息技术有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "余姚-铁马-梁启坤"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "余姚|南京铁马信息技术有限公司|张燊"
+      ],
+      "adminOf": [
+        "余姚|南京铁马信息技术有限公司|黄立新"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "余姚-铁马-廖建军__余姚__南京铁马信息技术有限公司",
+      "name": "余姚-铁马-廖建军",
+      "areas": [
+        "余姚"
+      ],
+      "companies": [
+        "南京铁马信息技术有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "余姚-铁马-廖建军"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "余姚|南京铁马信息技术有限公司|张燊"
+      ],
+      "adminOf": [
+        "余姚|南京铁马信息技术有限公司|黄立新"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "张燊__余姚__南京铁马信息技术有限公司",
+      "name": "张燊",
+      "areas": [
+        "余姚"
+      ],
+      "companies": [
+        "南京铁马信息技术有限公司"
+      ],
+      "roles": [
+        "项目经理"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "余姚-铁马-梁启坤",
+        "余姚-铁马-贺金锐",
+        "余姚-铁马-廖建军"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [
+        "18768522922@139.com"
+      ],
+      "notes": [],
+      "status": "部分补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "镇海-虹信-任松林__镇海__武汉虹信技术服务有限责任公司",
+      "name": "镇海-虹信-任松林",
+      "areas": [
+        "镇海"
+      ],
+      "companies": [
+        "武汉虹信技术服务有限责任公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "镇海-虹信-任松林"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "镇海|武汉虹信技术服务有限责任公司|何增峰"
+      ],
+      "adminOf": [
+        "镇海|武汉虹信技术服务有限责任公司|苗青杰"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "镇海-虹信-王顺利__镇海__武汉虹信技术服务有限责任公司",
+      "name": "镇海-虹信-王顺利",
+      "areas": [
+        "镇海"
+      ],
+      "companies": [
+        "武汉虹信技术服务有限责任公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "镇海-虹信-王顺利"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "镇海|武汉虹信技术服务有限责任公司|何增峰"
+      ],
+      "adminOf": [
+        "镇海|武汉虹信技术服务有限责任公司|苗青杰"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "镇海-虹信-杨勇波__镇海__武汉虹信技术服务有限责任公司",
+      "name": "镇海-虹信-杨勇波",
+      "areas": [
+        "镇海"
+      ],
+      "companies": [
+        "武汉虹信技术服务有限责任公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "镇海-虹信-杨勇波"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "镇海|武汉虹信技术服务有限责任公司|何增峰"
+      ],
+      "adminOf": [
+        "镇海|武汉虹信技术服务有限责任公司|苗青杰"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "镇海-浙天-郑忠华__镇海__浙江浙天通信工程有限公司",
+      "name": "镇海-浙天-郑忠华",
+      "areas": [
+        "镇海"
+      ],
+      "companies": [
+        "浙江浙天通信工程有限公司"
+      ],
+      "roles": [
+        "施工队长"
+      ],
+      "teamLeaders": [
+        "镇海-浙天-郑忠华"
+      ],
+      "linkedTeamLeaders": [],
+      "projectManagerOf": [
+        "镇海|浙江浙天通信工程有限公司|段言"
+      ],
+      "adminOf": [
+        "镇海|浙江浙天通信工程有限公司|苗青杰"
+      ],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "周景远__北仑__武汉虹信技术服务有限责任公司",
+      "name": "周景远",
+      "areas": [
+        "北仑"
+      ],
+      "companies": [
+        "武汉虹信技术服务有限责任公司"
+      ],
+      "roles": [
+        "管理员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "北仑-虹信-周标",
+        "北仑-虹信-孙龙龙",
+        "北仑-虹信-周利"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "周亮__宁海__浙江八方电信有限公司",
+      "name": "周亮",
+      "areas": [
+        "宁海"
+      ],
+      "companies": [
+        "浙江八方电信有限公司"
+      ],
+      "roles": [
+        "项目经理"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "宁海-八方-唐少剑",
+        "宁海-八方-楼琨珂",
+        "宁海-八方-李斌",
+        "宁海-八方-孙海利"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [
+        "zhouliang2172@126.com"
+      ],
+      "notes": [],
+      "status": "部分补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    },
+    {
+      "personKey": "朱宝行__鄞州__杭州纵横通信股份有限公司",
+      "name": "朱宝行",
+      "areas": [
+        "鄞州"
+      ],
+      "companies": [
+        "杭州纵横通信股份有限公司"
+      ],
+      "roles": [
+        "监理人员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "鄞州-纵横-屈俊灿",
+        "鄞州-纵横-杨勇波"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "已补充监理姓名",
+      "sources": [
+        "监理数据库.json"
+      ]
+    },
+    {
+      "personKey": "朱昊鹤__鄞州__杭州纵横通信股份有限公司",
+      "name": "朱昊鹤",
+      "areas": [
+        "鄞州"
+      ],
+      "companies": [
+        "杭州纵横通信股份有限公司"
+      ],
+      "roles": [
+        "管理员"
+      ],
+      "teamLeaders": [],
+      "linkedTeamLeaders": [
+        "鄞州-纵横-屈俊灿",
+        "鄞州-纵横-杨勇波"
+      ],
+      "projectManagerOf": [],
+      "adminOf": [],
+      "supervisionCompanies": [],
+      "supervisorRole": "",
+      "supervisorPhone": "",
+      "supervisorDingTalkName": "",
+      "supervisorDingTalkId": "",
+      "emails": [],
+      "notes": [],
+      "status": "待补充",
+      "sources": [
+        "施工队伍映射关系.json"
+      ]
+    }
+  ]
+}
